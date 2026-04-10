@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1W2gN8mPUPbtL5bU1aBsflpTOwgy47gb8A&s');
+    background-size: 100% auto;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    text-align: left;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.painel-botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: fit-content;
+    margin-top: 10px;
+}
+
+.linha-xp {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.btn-registrar {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.painel-pontos {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px; 
+}

@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+        <h1>Sistema de Pontuação</h1>
+      
+        <div class="container-principal">
+        <div>
+            <input id="input-task-name" placeholder="Quantidade de rodadas"/>
+        </div>
+
+        <div class="painel-botoes">
+            <button class="btn-registrar" onclick="onButtonClick()">Registrar Rodada</button>
+
+        <div class="painel-pontos">
+        <div>
+            <input id="input-pontos" type="number" placeholder="Quantidade de pontos (Ex: 0)"/>
+        </div>
+                    
+            <div class="linha-xp">
+            <button class="btn-10" onclick="addPoints(10)">+10 XP</button>
+
+            <button class="btn--5" onclick="addPoints(-5)">-05 XP</button>
+        </div>
+        </div>
+        </div>
+
+        <ul id="ul-task"></ul>
+    </div>
+    </body>
+</html>
